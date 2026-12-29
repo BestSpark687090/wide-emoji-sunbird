@@ -46,6 +46,7 @@ const settings = phoenix.settings.define({
   },
 });
 
+
 function configure(changed = {}) {
   if (library === undefined) return;
   const { ratio, least, anchor } = {
