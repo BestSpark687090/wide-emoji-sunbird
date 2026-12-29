@@ -7,7 +7,7 @@
 // Sunbird loads the copy in its native/ folder when the hash matches, and
 // only downloads from this link when there is none. Upload it there to share
 // the plugin; nothing is hosted there yet.
-const URL = "https://bestspark.org/wide-emoji/da07613b63f58f4fb9a1c21b045d58b6d1fedf7249dfde321f30662440b772b4.so";
+const URL = "https://raw.githubusercontent.com/BestSpark687090/wide-emoji/main/da07613b63f58f4fb9a1c21b045d58b6d1fedf7249dfde321f30662440b772b4.so";
 const SHA256 = "da07613b63f58f4fb9a1c21b045d58b6d1fedf7249dfde321f30662440b772b4";
 
 let library;
