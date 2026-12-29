@@ -1,0 +1,22 @@
+[package]
+name = "wide-emoji"
+version = "1.0.1"
+license = "EUPL-1.2"
+edition = "2024"
+description = "Stretches jumbo emoji in Discord Phoenix, as a Sunbird native library"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+phoenix-sigs = { git = "https://github.com/sunbird-tools/sunbird", rev = "c165a6e" }
+phoenix-hook = { git = "https://github.com/sunbird-tools/sunbird", rev = "c165a6e" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+libc = "0.2"
+
+[profile.release]
+lto = "thin"
+strip = true
