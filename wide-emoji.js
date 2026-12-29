@@ -1,14 +1,14 @@
 // @description Stretches emoji-only messages' big emoji sideways
-// @version 1.0.0
+// @version 1.0.1
 // @author BestSpark
 // @platform linux-x86_64
 // @permissions native
 
 // Sunbird loads the copy in its native/ folder when the hash matches, and
 // only downloads from this link when there is none. Upload it there to share
-// the plugin; nothing is hosted there yet.
-const URL = "https://github.com/BestSpark687090/wide-emoji-sunbird/raw/refs/heads/main/da07613b63f58f4fb9a1c21b045d58b6d1fedf7249dfde321f30662440b772b4.so";
-const SHA256 = "da07613b63f58f4fb9a1c21b045d58b6d1fedf7249dfde321f30662440b772b4";
+// the plugin.
+const URL = "https://raw.githubusercontent.com/BestSpark687090/wide-emoji-sunbird/main/7c921c8a87dc3087d84760349dd4a15c20fe3d5a312086aaf6ede00dc4d1dac5.so";
+const SHA256 = "7c921c8a87dc3087d84760349dd4a15c20fe3d5a312086aaf6ede00dc4d1dac5";
 
 let library;
 
