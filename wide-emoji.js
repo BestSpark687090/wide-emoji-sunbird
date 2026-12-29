@@ -41,7 +41,7 @@ const settings = phoenix.settings.define({
       { value: "center", label: "Middle" },
       { value: "left", label: "Left edge" },
     ],
-    default: "center",
+    default: "left",
     onChange: (value) => configure({ anchor: value }),
   },
 });
